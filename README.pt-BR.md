@@ -1,7 +1,3 @@
----
-
-<a name="pt"></a>
-
 # Olá, eu sou Vinicius Damaceno 👋
 
 ### Gerente de TI | Desenvolvedor de Software | Integração de Sistemas | Entusiasta de Tecnologia
