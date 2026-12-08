@@ -1,3 +1,11 @@
+<div align="center">
+
+[![🇺🇸 English](https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8%20English-012169?style=for-the-badge)](https://github.com/lvdamaceno/lvdamaceno/blob/main/README.md)&nbsp;&nbsp;[![🇧🇷 Português](https://img.shields.io/badge/%F0%9F%87%A7%F0%9F%87%B7%20Portugu%C3%AAs-009C3B?style=for-the-badge)](https://github.com/lvdamaceno/lvdamaceno/blob/main/README.pt-BR.md)
+
+</div>
+
+---
+
 # Olá, eu sou Vinicius Damaceno 👋
 
 ### Gerente de TI | Desenvolvedor de Software | Integração de Sistemas | Entusiasta de Tecnologia
