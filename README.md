@@ -220,11 +220,11 @@ and operational reporting.
 
 <div align="center">
 
-<img width="49%" src="./profile/stats.svg" alt="GitHub Statistics" />
+  <img width="49%" src="https://raw.githubusercontent.com/lvdamaceno/lvdamaceno/main/profile/stats.svg?v=2" alt="GitHub Statistics" />
 
-<img width="49%" src="./profile/top-langs.svg" alt="Most Used Languages" />
+  <img width="49%" src="https://raw.githubusercontent.com/lvdamaceno/lvdamaceno/main/profile/top-langs.svg?v=2" alt="Most Used Languages" />
 
-<img width="98%" src="https://streak-stats.demolab.com/?user=lvdamaceno&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <img width="98%" src="https://streak-stats.demolab.com/?user=lvdamaceno&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
