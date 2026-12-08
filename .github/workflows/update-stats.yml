@@ -27,7 +27,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=lvdamaceno&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true
+          options: username=lvdamaceno&show_icons=true&theme=github_dark&hide_border=true
           path: profile/stats.svg
           token: ${{ secrets.PROFILE_STATS_TOKEN }}
 
@@ -38,6 +38,13 @@ jobs:
           options: username=lvdamaceno&layout=compact&theme=github_dark&hide_border=true
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Validate generated cards
+        run: |
+          if grep -qiE 'Something went wrong|Resource not accessible|Bad credentials' profile/*.svg; then
+            echo "::error::Failed to generate GitHub statistics"
+            exit 1
+          fi
 
       - name: Commit and push generated cards
         run: |
