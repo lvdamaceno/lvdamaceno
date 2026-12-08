@@ -23,6 +23,28 @@ I'm passionate about solving real-world business problems through technology, bu
 - 🤖 Artificial Intelligence and Agentic Development
 - 📚 Continuous Learning and Open Source
 
+
+## 💼 IT Management & Leadership
+
+My professional experience goes beyond software development,
+combining technical expertise with IT management and business strategy.
+
+- IT strategy and technology planning
+- Technology infrastructure management
+- Enterprise software implementation
+- ERP administration and integration
+- Business process optimization
+- Technical project management
+- IT governance and operational continuity
+- Technology vendor management
+- Digital transformation initiatives
+- Technical documentation and knowledge management
+
+I believe technology should be aligned with business objectives,
+delivering measurable value through reliable systems,
+efficient processes, and sustainable software solutions.
+
+
 ## 🛠️ Tech Stack
 
 ### Programming Languages
