@@ -124,28 +124,6 @@ I have hands-on experience developing and maintaining integrations between enter
 | DevOps | Version control, CI/CD, deployment automation |
 | Artificial Intelligence | AI-assisted development, agentic workflows |
 
-## 🔭 Currently Exploring
-
-- Agent-first software development
-- AI agents and workflow orchestration
-- Software architecture and system design
-- Modern full-stack web development
-- IT governance and digital transformation
-- Knowledge management and technical documentation
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lvdamaceno&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lvdamaceno&layout=compact&theme=github_dark&hide_border=true" />
-
-<img width="98%" src="https://streak-stats.demolab.com/?user=lvdamaceno&theme=github-dark-blue&hide_border=true" />
-
-</div>
-
-
 ## 🚀 Professional Projects & Solutions
 
 A selection of real-world projects focused on enterprise integration,
@@ -228,6 +206,27 @@ and operational reporting.
 
 > Some professional projects are proprietary and maintained in
 > private repositories due to business confidentiality.
+
+## 🔭 Currently Exploring
+
+- Agent-first software development
+- AI agents and workflow orchestration
+- Software architecture and system design
+- Modern full-stack web development
+- IT governance and digital transformation
+- Knowledge management and technical documentation
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lvdamaceno&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lvdamaceno&layout=compact&theme=github_dark&hide_border=true" />
+
+<img width="98%" src="https://streak-stats.demolab.com/?user=lvdamaceno&theme=github-dark-blue&hide_border=true" />
+
+</div>
 
 
 ## 🏅 Achievements
