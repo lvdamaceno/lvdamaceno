@@ -1,3 +1,10 @@
+<div align="center">
+
+[![Switch to Português](https://img.shields.io/badge/Switch%20to-Portugu%C3%AAs-009C3B?style=for-the-badge)](https://github.com/lvdamaceno/lvdamaceno/blob/main/README.pt-BR.md)
+
+</div>
+
+---
 
 # Hi there, I'm Vinicius Damaceno 👋
 
