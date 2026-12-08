@@ -23,14 +23,13 @@ jobs:
       - name: Create profile directory
         run: mkdir -p profile
 
-      
       - name: Generate GitHub Stats
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=lvdamaceno&show_icons=true&theme=github_dark&hide_border=true
+          options: username=lvdamaceno&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
 
       - name: Generate Top Languages
         uses: readme-tools/github-readme-stats-action@v1
