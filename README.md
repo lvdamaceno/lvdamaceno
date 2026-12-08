@@ -123,6 +123,91 @@ I have hands-on experience developing and maintaining integrations between enter
 
 </div>
 
+
+## 🚀 Professional Projects & Solutions
+
+A selection of real-world projects focused on enterprise integration,
+business automation, operational efficiency, and software engineering.
+
+### 🔗 ERP & E-commerce Integration
+
+Development of integration solutions between Sankhya ERP and VTEX,
+automating product catalogs, SKUs, inventory synchronization,
+pricing, promotional prices, and data consistency across platforms.
+
+**Technologies:** Python · REST APIs · SQL Server · Sankhya · VTEX
+
+### 📦 Order Monitoring & Notification System
+
+Automated e-commerce order monitoring system with real-time status
+notifications, delivery tracking, order persistence, and operational
+reports delivered through Telegram.
+
+**Technologies:** Python · SQLite · Telegram Bot API · VTEX OMS
+
+### 🛒 E-commerce Platform Architecture
+
+Design and architecture of an independent e-commerce platform
+integrated with an enterprise ERP, including storefront,
+administrative portal, payment services, inventory management,
+caching, and asynchronous processing.
+
+**Technologies:** Next.js · FastAPI · PostgreSQL · Redis · REST APIs
+
+### 🛠️ Field Service & Assembly Integration
+
+Enterprise integration designed to automate furniture assembly
+service orders, connecting ERP sales data with field service
+management workflows.
+
+**Technologies:** Python · Sankhya ERP · REST APIs · SQL Server
+
+### 📋 Project Management & Operational Kanban
+
+Development of a customized Kanban solution for managing furniture
+design projects, tracking operational workflows, and improving
+team visibility and organization.
+
+**Technologies:** Google Apps Script · JavaScript · Google Sheets
+
+### 🤖 Business Process Automation
+
+Development of automated solutions for repetitive business
+operations, including bulk ERP updates, scheduled integrations,
+data processing, task creation, and notification workflows.
+
+**Technologies:** Python · Pandas · REST APIs · GitHub Actions · Trello
+
+### 🗄️ Enterprise Data & Business Intelligence
+
+Development of complex SQL queries, operational reports,
+data extraction pipelines, and business intelligence solutions
+supporting management and decision-making.
+
+**Technologies:** SQL Server · T-SQL · Python · Pandas
+
+### 🖼️ Product Image Distribution API
+
+Development of a lightweight API for retrieving product images
+stored in enterprise databases, providing HTTP-based image
+distribution and local caching.
+
+**Technologies:** Python · Flask · SQL Server · REST APIs
+
+### 📱 Field Operations Data Integration
+
+Integration with field operations platforms for automated
+data extraction, scheduling information, custom fields,
+and operational reporting.
+
+**Technologies:** Python · XML · REST APIs · Data Processing
+
+---
+
+> Some professional projects are proprietary and maintained in
+> private repositories due to business confidentiality.
+
+
 ## 🏅 Achievements
 
 [![@lvdamaceno's Holopin board](https://holopin.me/lvdamaceno)](https://holopin.io/@lvdamaceno)
